@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我们的故事 - 初恋照片回忆录</title>
+  <link rel="stylesheet" href="/css/album.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="album-bg"></div>
+
+  <!-- 章节导航 -->
+  <nav id="chapterNav" class="chapter-nav hidden">
+    <button class="nav-toggle" id="navToggle" title="章节导航">☰</button>
+    <ul id="chapterList" class="chapter-list"></ul>
+  </nav>
+
+  <!-- 翻页容器 -->
+  <div id="albumContainer" class="album-container">
+    <div id="album" class="album"></div>
+  </div>
+
+  <!-- 翻页控制 -->
+  <div class="controls">
+    <button id="prevBtn" class="ctrl-btn" title="上一页">‹</button>
+    <span id="pageInfo" class="page-info"></span>
+    <button id="nextBtn" class="ctrl-btn" title="下一页">›</button>
+  </div>
+
+  <!-- 音乐播放器 -->
+  <div id="musicPlayer" class="music-player hidden">
+    <audio id="bgMusic" loop></audio>
+    <button id="musicToggle" class="music-btn" title="背景音乐">
+      <span class="music-icon">♪</span>
+    </button>
+    <span id="musicTitle" class="music-title"></span>
+  </div>
+
+  <!-- 加载提示 -->
+  <div id="loading" class="loading">
+    <div class="loading-heart">❤</div>
+    <p>正在翻开回忆...</p>
+  </div>
+
+  <script src="/js/page-flip.browser.js"></script>
+  <script src="/js/album.js"></script>
+</body>
+</html>

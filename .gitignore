@@ -1,0 +1,8 @@
+node_modules/
+data/
+uploads/photos/
+uploads/thumbnails/
+uploads/music/
+admin/dist/
+admin/node_modules/
+.claude/
